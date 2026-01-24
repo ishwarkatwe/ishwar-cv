@@ -1,132 +1,122 @@
 import type { Metadata } from "next";
-import { Mail, Phone, MapPin, Send, MessageSquare } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Mail, Phone, MapPin, MessageSquare, Zap, Globe, Shield } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
     title: "Contact | Ishwar Katwe",
-    description: "Get in touch with Ishwar Katwe for collaborations, inquiries, or just to say hi.",
+    description: "Initialize transmission with Ishwar Katwe for high-impact collaborations and architectural consulting.",
 };
 
 export default function ContactPage() {
     return (
-        <div className="container-custom section-padding animate-fade-in">
-            <div className="max-w-5xl mx-auto">
-                <div className="text-center mb-12 md:mb-16 space-y-4">
-                    <h1 className="text-3xl font-bold font-heading md:text-4xl lg:text-5xl">
-                        Get In <span className="text-gradient">Touch</span>
-                    </h1>
-                    <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                        Have a project in mind or just want to chat? I&apos;m always open to discussing new opportunities and ideas.
-                    </p>
-                </div>
+        <main className="min-h-screen relative overflow-hidden mesh-gradient">
+            {/* Dynamic Background Elements */}
+            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                <div className="absolute top-[20%] right-[-5%] w-[35%] h-[35%] bg-primary/10 blur-[100px] bg-float-1 rounded-full" />
+                <div className="absolute bottom-[10%] left-[-5%] w-[30%] h-[30%] bg-secondary/10 blur-[120px] bg-float-2 rounded-full" />
+            </div>
 
-                <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 md:gap-12">
-                    {/* Contact Information */}
-                    <div className="lg:col-span-2 space-y-6">
-                        <Card className="glass-panel">
-                            <CardHeader>
-                                <CardTitle className="text-xl flex items-center gap-2">
-                                    <MessageSquare className="h-5 w-5 text-primary" />
-                                    Contact Details
-                                </CardTitle>
-                                <CardDescription>
-                                    Feel free to reach out through any of these channels.
-                                </CardDescription>
-                            </CardHeader>
-                            <CardContent className="space-y-6">
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-lg">
-                                        <Mail className="h-5 w-5 text-primary" />
-                                    </div>
-                                    <div>
-                                        <p className="font-medium">Email</p>
-                                        <a href="mailto:ishwar.katwe0816@gmail.com" className="text-muted-foreground hover:text-primary transition-colors text-sm md:text-base">
-                                            ishwar.katwe0816@gmail.com
-                                        </a>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-lg">
-                                        <Phone className="h-5 w-5 text-primary" />
-                                    </div>
-                                    <div>
-                                        <p className="font-medium">Phone</p>
-                                        <p className="text-muted-foreground text-sm md:text-base">+91 9632463245</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-lg">
-                                        <MapPin className="h-5 w-5 text-primary" />
-                                    </div>
-                                    <div>
-                                        <p className="font-medium">Location</p>
-                                        <p className="text-muted-foreground text-sm md:text-base">Bengaluru, Karnataka, India</p>
-                                    </div>
-                                </div>
-                            </CardContent>
-                        </Card>
-
-                        <div className="p-6 rounded-2xl bg-gradient-to-br from-primary/10 to-secondary/10 border border-primary/20">
-                            <h3 className="font-bold mb-2">Office Hours</h3>
-                            <p className="text-sm text-muted-foreground">
-                                Monday - Friday: 9am - 6pm (IST)<br />
-                                Weekend: Available for urgent matters
-                            </p>
+            <div className="container-custom section-padding relative z-10">
+                <div className="max-w-6xl mx-auto">
+                    {/* Header Section */}
+                    <div className="text-center mb-16 md:mb-24 space-y-6">
+                        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full aero-glass shiny-border text-primary text-sm font-bold uppercase tracking-widest mb-4">
+                            <Zap className="h-4 w-4 fill-primary" />
+                            Direct Channel Open
                         </div>
+                        <h1 className="heading-shiny leading-tight">
+                            Initialize <span className="text-iridescent">Transmission</span>
+                        </h1>
+                        <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto font-medium">
+                            Ready to evolve your digital architecture? Let&apos;s build the future of intelligent systems together.
+                        </p>
                     </div>
 
-                    {/* Contact Form */}
-                    <div className="lg:col-span-3">
-                        <Card className="glass-panel h-full">
-                            <CardHeader>
-                                <CardTitle className="text-xl">Send a Message</CardTitle>
-                                <CardDescription>
-                                    Fill out the form below and I&apos;ll get back to you as soon as possible.
-                                </CardDescription>
-                            </CardHeader>
-                            <CardContent>
-                                <form className="space-y-4 md:space-y-6">
-                                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                        <div className="space-y-2">
-                                            <Label htmlFor="name">Name</Label>
-                                            <Input id="name" placeholder="John Doe" className="bg-background/50" />
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-16">
+                        {/* Contact Information */}
+                        <div className="lg:col-span-5 space-y-8">
+                            <Card className="aero-glass shiny-border border-white/5 overflow-hidden group">
+                                <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
+                                <CardHeader className="pb-8">
+                                    <CardTitle className="text-2xl font-heading text-white flex items-center gap-3">
+                                        <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                                            <MessageSquare className="h-5 w-5" />
                                         </div>
-                                        <div className="space-y-2">
-                                            <Label htmlFor="email">Email</Label>
-                                            <Input id="email" type="email" placeholder="john@example.com" className="bg-background/50" />
+                                        Secure Channels
+                                    </CardTitle>
+                                    <CardDescription className="text-muted-foreground font-medium text-base">
+                                        Connect via encrypted endpoints for professional inquiries.
+                                    </CardDescription>
+                                </CardHeader>
+                                <CardContent className="space-y-8">
+                                    <div className="flex items-start gap-5 group/item">
+                                        <div className="bg-white/5 p-4 rounded-xl aero-glass shiny-border group-hover/item:text-primary transition-colors">
+                                            <Mail className="h-6 w-6" />
+                                        </div>
+                                        <div className="space-y-1">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Digital Mail</p>
+                                            <a href="mailto:ishwar.katwe0816@gmail.com" className="text-white hover:text-iridescent transition-all font-bold text-lg block">
+                                                ishwar.katwe0816@gmail.com
+                                            </a>
                                         </div>
                                     </div>
 
-                                    <div className="space-y-2">
-                                        <Label htmlFor="subject">Subject</Label>
-                                        <Input id="subject" placeholder="Project Inquiry" className="bg-background/50" />
+                                    <div className="flex items-start gap-5 group/item">
+                                        <div className="bg-white/5 p-4 rounded-xl aero-glass shiny-border group-hover/item:text-secondary transition-colors">
+                                            <Phone className="h-6 w-6" />
+                                        </div>
+                                        <div className="space-y-1">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Voice Frequency</p>
+                                            <p className="text-white font-bold text-lg">+91 9632463245</p>
+                                        </div>
                                     </div>
 
-                                    <div className="space-y-2">
-                                        <Label htmlFor="message">Message</Label>
-                                        <Textarea
-                                            id="message"
-                                            placeholder="Write your message here..."
-                                            className="min-h-[150px] bg-background/50"
-                                        />
+                                    <div className="flex items-start gap-5 group/item">
+                                        <div className="bg-white/5 p-4 rounded-xl aero-glass shiny-border group-hover/item:text-purple-400 transition-colors">
+                                            <MapPin className="h-6 w-6" />
+                                        </div>
+                                        <div className="space-y-1">
+                                            <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Global Presence</p>
+                                            <p className="text-white font-bold text-lg">Bengaluru, KA, India</p>
+                                        </div>
                                     </div>
+                                </CardContent>
+                            </Card>
 
-                                    <Button className="w-full h-12 text-base font-medium transition-all hover:scale-[1.02]" size="lg">
-                                        <Send className="mr-2 h-4 w-4" />
-                                        Send Message
-                                    </Button>
-                                </form>
-                            </CardContent>
-                        </Card>
+                            <div className="grid grid-cols-2 gap-4">
+                                <div className="aero-glass shiny-border p-6 rounded-2xl space-y-3">
+                                    <Globe className="h-5 w-5 text-primary" />
+                                    <h3 className="font-bold text-white text-sm">Remote First</h3>
+                                    <p className="text-xs text-muted-foreground font-medium">Available for global timezones.</p>
+                                </div>
+                                <div className="aero-glass shiny-border p-6 rounded-2xl space-y-3">
+                                    <Shield className="h-5 w-5 text-secondary" />
+                                    <h3 className="font-bold text-white text-sm">Confidential</h3>
+                                    <p className="text-xs text-muted-foreground font-medium">Privacy-first communication.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Contact Form */}
+                        <div className="lg:col-span-7">
+                            <Card className="aero-glass shiny-border border-white/5 h-full relative overflow-hidden">
+                                <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-32 -mt-32 pointer-events-none" />
+                                <CardHeader className="pb-10">
+                                    <CardTitle className="text-2xl font-heading text-white">Broadcast Message</CardTitle>
+                                    <CardDescription className="text-muted-foreground font-medium text-base">
+                                        Submissions prioritized by architectural complexity.
+                                    </CardDescription>
+                                </CardHeader>
+                                <CardContent>
+                                    <ContactForm />
+                                </CardContent>
+                            </Card>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </main>
     );
 }
+
