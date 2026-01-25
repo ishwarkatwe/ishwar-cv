@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
-    title: "Portfolio | Learning Resources",
+    title: "Learning Resources | Ishwar Katwe",
     description: "Curated list of learning resources for developers.",
 };
 

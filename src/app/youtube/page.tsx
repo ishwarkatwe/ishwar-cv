@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import VideoGrid from "@/components/VideoGrid";
 
 export const metadata: Metadata = {
-    title: "Portfolio | YouTube",
+    title: "YouTube | Ishwar Katwe",
     description: "Latest videos from the channel.",
 };
 

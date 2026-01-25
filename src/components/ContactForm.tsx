@@ -35,7 +35,7 @@ export default function ContactForm() {
                         id="name"
                         name="name"
                         required
-                        placeholder="Ishwar Katwe"
+                        placeholder="Full Name"
                         className="h-14 bg-white/5 border-white/10 rounded-xl focus:ring-primary/50 transition-all aero-glass"
                     />
                 </div>
@@ -48,7 +48,7 @@ export default function ContactForm() {
                         name="email"
                         type="email"
                         required
-                        placeholder="ishwar@example.com"
+                        placeholder="Email Address"
                         className="h-14 bg-white/5 border-white/10 rounded-xl focus:ring-primary/50 transition-all aero-glass"
                     />
                 </div>

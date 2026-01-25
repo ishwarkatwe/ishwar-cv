@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Code, Database, Cpu, Wrench } from "lucide-react";
 
 export const metadata: Metadata = {
-    title: "Portfolio | Skills",
+    title: "Skills | Ishwar Katwe",
     description: "My technical skills and expertise.",
 };
 

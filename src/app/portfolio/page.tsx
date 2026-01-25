@@ -2,7 +2,7 @@ import ProjectCard from "@/components/ProjectCard";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Portfolio | Projects",
+    title: "Projects | Ishwar Katwe",
     description: "Check out my latest web development projects.",
 };
 
