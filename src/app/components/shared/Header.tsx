@@ -16,6 +16,7 @@ function NavBar() {
           </div>
           <div className="flex h-16">
             <NavLink label="Home" value="/home" />
+            <NavLink label="Projects" value="/projects" />
             <NavLink label="Notes" value="/notes" />
           </div>
           <div>
